@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+<style>@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}.l{animation:p 1.6s infinite}
+@keyframes up{from{transform:translateY(80px)}to{transform:none}}.w{animation:up 1.2s ease-out both}</style>
+<rect width="1200" height="460" fill="#0A0A0A"/>
+<line x1="70" y1="40" x2="1130" y2="40" stroke="#222"/>
+<text x="70" y="100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="22" fill="#ECE6D6">Praveen Chourasia</text>
+<text x="70" y="132" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8B949E">AI Engineer · SRMIST</text>
+<text x="70" y="158" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#8B949E">© 2026</text>
+<text x="760" y="100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="19" fill="#ECE6D6">Chennai, TN</text>
+<text x="760" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8B949E">12.8231° N</text>
+<text x="760" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8B949E">80.0442° E · IST</text>
+<text x="960" y="100" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="19" fill="#ECE6D6">Open to</text>
+<circle class="l" cx="1050" cy="94" r="6" fill="#3DA9FF"/>
+<text x="960" y="130" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Internships · Full-time</text>
+<text x="960" y="154" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8B949E">Freelance · Collabs</text>
+<g class="w"><text x="600" y="500" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="300" fill="#ECE6D6" textLength="1080" lengthAdjust="spacingAndGlyphs">pcodes007</text></g>
+</svg>

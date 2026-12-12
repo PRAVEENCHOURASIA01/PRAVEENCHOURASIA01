@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+<style>
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;letter-spacing:3px}
+.sans{font-family:'Helvetica Neue', Helvetica, Arial, sans-serif}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes rise{from{transform:translateY(30px)}to{transform:none}}
+@keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(560px)}}
+.ring{transform-origin:1060px 590px;animation:spin 18s linear infinite}
+.live{animation:pulse 1.6s ease-in-out infinite}
+.big{animation:rise .9s ease-out both}
+.scan{animation:scan 4s linear infinite}
+</style>
+<defs>
+<radialGradient id="glow" cx="50%" cy="45%" r="50%"><stop offset="0" stop-color="#3DA9FF" stop-opacity=".22"/><stop offset="1" stop-color="#3DA9FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="sl" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3DA9FF" stop-opacity="0"/><stop offset=".85" stop-color="#3DA9FF" stop-opacity=".3"/><stop offset="1" stop-color="#3DA9FF" stop-opacity="0"/></linearGradient>
+<clipPath id="pc"><rect x="0" y="0" width="520" height="520"/></clipPath>
+<path id="circ" d="M1060,590 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/>
+</defs>
+<rect width="1200" height="720" rx="18" fill="#0A0A0A"/>
+<path d="M24,46V24H46 M1154,24H1176V46 M24,674V696H46 M1154,696H1176V674" stroke="#3a3a3a" stroke-width="2" fill="none"/>
+<circle cx="600" cy="330" r="330" fill="url(#glow)"/>
+<circle cx="600" cy="320" r="290" fill="none" stroke="#3DA9FF" stroke-opacity=".35" stroke-dasharray="2 9"/>
+<text x="70" y="78" class="mono" fill="#ECE6D6" font-size="17" font-weight="700">PRAVEEN CHOURASIA</text>
+<text x="70" y="104" class="mono" fill="#8B949E" font-size="14">AI ENGINEER · LLMs · RAG · AGENTS</text>
+<text x="1130" y="78" class="mono" fill="#ECE6D6" font-size="17" font-weight="700" text-anchor="end">STUDYING AT SRMIST</text>
+<circle class="live" cx="818" cy="99" r="5" fill="#3DA9FF"/>
+<text x="1130" y="104" class="mono" fill="#8B949E" font-size="14" text-anchor="end">CHENNAI, TN · OPEN TO WORK</text>
+<g class="big"><text x="600" y="345" text-anchor="middle" class="sans" font-size="240" font-weight="900" fill="#3DA9FF" textLength="1060" lengthAdjust="spacingAndGlyphs">PRAVEEN</text></g>
+
+<text class="sans" font-weight="800" font-size="44" fill="#ECE6D6"><tspan x="70" y="520">I train the models,</tspan><tspan x="70" y="572">and ship the</tspan><tspan x="70" y="624" fill="#3DA9FF">AI systems around them.</tspan></text>
+<text x="905" y="455" class="sans" font-size="54" font-weight="800" fill="#ECE6D6">18</text>
+<text x="905" y="482" class="mono" font-size="11" fill="#8B949E">PUBLIC REPOS</text>
+<text x="1050" y="455" class="sans" font-size="54" font-weight="800" fill="#ECE6D6">05</text>
+<text x="1050" y="482" class="mono" font-size="12" fill="#8B949E">AI PROJECTS</text>
+<g class="ring"><text class="mono" font-size="12.5" fill="#ECE6D6" letter-spacing="2.2"><textPath href="#circ">OPEN TO INTERNSHIPS · AI RESEARCH · COLLABORATIONS · </textPath></text></g>
+<circle cx="1060" cy="590" r="66" fill="#3DA9FF"/>
+<path d="M1050,566 l18,-18 M1056,548 h12 v12" stroke="#0A0A0A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="1060" y="595" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#0A0A0A">LET'S</text>
+<text x="1060" y="618" text-anchor="middle" class="sans" font-size="20" font-weight="900" fill="#0A0A0A">TALK</text>
+</svg>
