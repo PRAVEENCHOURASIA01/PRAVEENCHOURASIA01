@@ -3,8 +3,8 @@
 4:I[1380,[],""]
 9:"static/chunks/825-23e91519e8305860.js"
 a:"static/chunks/973-de1c3bae5c5eb4f5.js"
-b:"static/chunks/108-e11024426a9bc823.js"
-c:"static/chunks/app/%5B%5B...path%5D%5D/page-642888a195c7ef21.js"
+b:"static/chunks/108-b772b7710031e604.js"
+c:"static/chunks/app/%5B%5B...path%5D%5D/page-34ff145550eeca44.js"
 d:I[5587,["825","$9","973","$a","108","$b","812","$c"],""]
 e:I[887,[],"OutletBoundary"]
 f:"$Sreact.suspense"
@@ -18,7 +18,7 @@ f:"$Sreact.suspense"
 7:X
 8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"heading","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"This page is unavailable."}],["$","$Ld",null,{"href":"/","children":"Back home →"}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
 1:[["children",{"s":"_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"praveenchourasia.official"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/feed.xml"}],["$","link","2",{"rel":"icon","href":"/PRAVEENCHOURASIA01/icon.svg?c0c90c6735445f7c","type":"image/svg+xml","sizes":"any"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$7"}},"u":"$@18","b":"UVMJB3h_g4AjoSBb3wxfR"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"praveenchourasia.official"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/feed.xml"}],["$","link","2",{"rel":"icon","href":"/PRAVEENCHOURASIA01/icon.svg?c0c90c6735445f7c","type":"image/svg+xml","sizes":"any"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$7"}},"u":"$@18","b":"grYwb4KpZ9xLCORQwygJ4"}
 10:null
 18:true
 7:300
