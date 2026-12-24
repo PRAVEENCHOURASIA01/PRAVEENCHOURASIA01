@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r=".9" fill="#566275"/></pattern></defs>
+<rect width="800" height="450" fill="#101926"/><rect width="800" height="450" fill="url(#dots)"/>
+<g fill="none" stroke="#5f94fb" stroke-width="2"><path d="M0 225H800M0 132H223C315 132 285 225 360 225M0 318H223C315 318 285 225 360 225"/><path stroke="#84ddbe" d="M470 225H800"/></g>
+<g fill="#182b45" stroke="#91b8ff" stroke-width="2"><circle cx="181" cy="132" r="9"/><circle cx="181" cy="225" r="9"/><circle cx="181" cy="318" r="9"/><rect x="338" y="163" width="124" height="124" rx="31"/><circle cx="620" cy="225" r="18" stroke="#84ddbe"/></g>
+<path d="M611 225l6 6 11-12" fill="none" stroke="#84ddbe" stroke-width="3"/>
+<path d="M380 255V194H404A21 21 0 0 1 404 236H380" stroke="#fff" stroke-width="12" fill="none"/>
+<g font-family="monospace" font-size="16" fill="#c6dbff" text-anchor="middle"><text x="180" y="109">Runbooks</text><text x="180" y="202">Incidents</text><text x="180" y="295">Logs</text><text x="620" y="189">Cited answer</text></g></svg>

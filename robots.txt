@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /metrics
+Disallow: /sync
+Disallow: /download
+
+Sitemap: https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/sitemap.xml
