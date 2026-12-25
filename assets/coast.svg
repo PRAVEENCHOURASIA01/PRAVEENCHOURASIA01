@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img" aria-labelledby="title desc">
+  <title id="title">Praveen Chourasia</title>
+  <desc id="desc">AI engineering and robotics in Chennai, India. A sailboat passes a red striped lighthouse at sunrise.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b6dfdf"/><stop offset=".5" stop-color="#f2efdb"/><stop offset=".78" stop-color="#ffdaab"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#6ebbbe"/><stop offset="1" stop-color="#13627a"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff854f"/><stop offset="1" stop-color="#ffc57f"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1200" height="352" rx="20"/></clipPath>
+    <path id="bird" d="M-14-4Q-6-5 0 0Q6-8 16-7Q5-4 0 4Q-5-1-14-4" fill="#163c4c"/>
+    <g id="tree"><path d="M-2 0Q-14-16 0-65Q12-15 3 0" fill="#144452"/><path d="M0-65Q-14-16-2 0" fill="#287071"/></g>
+    <g id="house">
+      <path d="M0 0v-20l10-10 10 10V0" fill="#fff5d8"/><path d="M20 0v-20h28V0" fill="#cf9a79"/>
+      <path d="M-3-19 10-32h28l14 13H19l-9-10L0-19" fill="#c15036"/>
+      <path d="M7 0v-12h6V0m11-8v-7h4v7m9 0v-7h4v7" fill="#194156"/>
+    </g>
+    <style>
+      text {fill:#10394a}
+      @media(prefers-reduced-motion:no-preference){
+        .boat{animation:drift 5s ease-in-out infinite}
+        .light{animation:glint 4s ease-in-out infinite}
+        @keyframes drift{50%{transform:translate(-4px,2px)}}
+        @keyframes glint{50%{opacity:.35}}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 0h1200v352H0z"/>
+    <circle cx="888" cy="171" r="82" fill="url(#sun)"/>
+    <g fill="#fff9e8" opacity=".82">
+      <path d="M689 135q18-7 43-5 17-13 32-8 24-41 56-5 20-4 28 11l61 7Z"/>
+      <path d="M984 74q27-8 51-6 14-16 32-9 22-48 56-6 26-12 44 9l42 8v5Z"/>
+      <path d="M843 163h130l-39-5h-62Z"/>
+      <path d="M530 214l53-4q13-9 31-5 18-22 43-1 23-8 36 5l56 5Z"/>
+    </g>
+    <use href="#bird" transform="translate(742 68) rotate(-10)"/>
+    <use href="#bird" transform="translate(780 85) scale(.65)"/>
+    <use href="#bird" transform="translate(799 47) scale(.46)"/>
+    <path fill="#82a9a7" d="M0 225l59 8 53-7 70 10 39-4 67 12 79-7 58 10 69-7 39 5 72-11 28 2 42-8 61 11 68-16 29 4 36 15 62-12 90 8 101-36 89 15v58H0Z"/>
+    <path fill="#518d94" d="M0 232l68 10 40-2 70 9 71-2 75 10 168-5 59-6 46 3 40-5 58-2 75 11 28-2 72-10 61 7 100-18 69 1 70-13v55H0Z"/>
+    <path fill="url(#sea)" d="M0 253h1200v99H0z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#fef2cc" stroke-width="2" d="M0 253h677m21 0h290m-720 11h135m9 0h49m44-4h170m31 10h113m-371 8h63m-29 16h90m-173 19h39m231-21h40m-143 30h85M192 281h102"/>
+      <path stroke="#9dd4ce" stroke-width="2" d="M20 269h111m68 3h29m61 4h88m27 13h65m163-8h40m-98-11h38m149 31h40m-81 20h34m-488-8h46m186 24h70m39 3h172m-13-8h60"/>
+      <path class="light" stroke="#ffdda4" stroke-width="3" d="M796 254h183m-144 5h105m-117 4h79m-44 4h94m-140 6h83m-43 5h68m-82 5h47m-22 8h61m-102 6h36m34 6h25m-64 10h46"/>
+    </g>
+    <g class="boat">
+      <path fill="#173949" d="M744 281v-83h2v83m-36-1h76l-12 9h-52Z"/>
+      <path fill="#fff9e3" d="M741 204v71h-29q19-23 29-71m8 15 32 56h-32Z"/>
+      <path fill="#dc5639" d="M744 199v9l-20-3Z"/>
+      <path fill="#96c9c2" d="M695 289h104l-62 2Z"/>
+    </g>
+    <path fill="#317977" d="M1200 187l-38 13-35 26-63 2-34 14-11 13-39 14-38 21h258Z"/>
+    <use href="#tree" transform="translate(1170 224) scale(1.5)"/>
+    <use href="#tree" transform="translate(1192 217) scale(1.23)"/>
+    <use href="#tree" transform="translate(1145 229) scale(.85)"/>
+    <use href="#house" transform="translate(1106 237) scale(.87)"/>
+    <use href="#house" transform="translate(1152 229) scale(1.1)"/>
+    <g transform="translate(1060 239)">
+      <path fill="#fff1d3" d="M-24 0l12-117h24L24 0Z"/>
+      <path fill="#de5737" d="M-17-70l3-28h28l3 28Zm-6 54 3-28h40l3 28Z"/>
+      <path fill="#16394e" opacity=".23" d="M2-117h10L24 0H2Z"/>
+      <path fill="#12374a" d="M-3 0v-16h6V0m-5-52v-10h4v10m-4-49v-8h4v8m-22-16h40l-7 8h-26Zm7 0v-23l13-9 13 9v23Z"/>
+      <path fill="#ffe29a" d="M-9-137H9v16H-9Z"/>
+      <path fill="#cd4e35" d="M-18-139 0-152l18 13Z"/>
+      <path fill="none" stroke="#153747" stroke-width="2" d="M0-151v-11m-19 45v-10h38v10M0-137v16"/>
+      <circle cy="-129" r="5" fill="#fffdeb"/>
+    </g>
+    <use href="#house" transform="translate(1070 247)"/>
+    <use href="#tree" transform="translate(1015 251) scale(.66)"/>
+    <path fill="#1c585c" d="M1200 212q-28-4-52 20l-65 12-35-6-40 12-15 15-52 17-27 21h286Z"/>
+    <path fill="#113b4c" d="M1200 243l-71 14-46-4-24 17-28-2-22 11-31 3-18 14-42 5-29 15-41 5-52 31h404Z"/>
+    <path fill="#16485a" d="M0 242l74 14 44 3 51 15 25 18 58 11 39 15 83 13 94 21H0Z"/>
+    <path fill="#0f3243" d="M0 257l58 10 24 14 67 8 33 24 112 20 36 19H0Zm1200-6-54 24-42 1-37 22-58 7-56 25-51 22h298Z"/>
+    <text x="59" y="84" font-family="Menlo,Consolas,monospace" font-weight="bold" font-size="21" letter-spacing="3">AI ENGINEERING  /  ROBOTICS</text>
+    <text x="55" y="165" font-family="Georgia,'Times New Roman',serif" font-size="81" letter-spacing="-3">Praveen <tspan font-style="italic">Chourasia</tspan></text>
+    <path transform="translate(68 198)" fill="none" stroke="#174453" stroke-width="2.6" d="M0 12Q-9 2-9-2a9 9 0 0 1 18 0Q9 2 0 12ZM3-2a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
+    <text x="90" y="207" font-family="Helvetica,Arial,sans-serif" font-size="24">Chennai, India</text>
+  </g>
+</svg>

@@ -1,87 +1,57 @@
-# Hi, I'm Praveen 👋
+<a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/"><img src="./assets/coast.svg" width="100%" alt="Praveen Chourasia · AI engineering and robotics · Chennai, India"></a>
 
-📍 **Chennai, India** | 🤖 **AI Engineer in the making** | 🦾 **Ex-Software Lead, Team SRMAUV**
+<p align="center">
+  <a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/"><strong>Website</strong></a> &nbsp; · &nbsp;
+  <a href="https://praveen007.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/praveen-chourasia/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/pcodes007">X</a> &nbsp; · &nbsp;
+  <a href="mailto:pcodes007@gmail.com">Email</a>
+</p>
 
-CSE (IoT) student at **SRM Institute of Science and Technology** (2023–2027). I train small models from scratch and ship the AI systems around them: retrieval, MCP servers, agents and the apps people actually use.
+I got into AI through **underwater robotics**. These days I train small language models from scratch and build search tools that show where an answer came from. I'm studying computer science (IoT) at **SRM Institute of Science and Technology**.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-B7410E?style=flat-square&logo=rust&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![ROS 2](https://img.shields.io/badge/-ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-6E56CF?style=flat-square&logo=anthropic&logoColor=white)
+- **Intel Unnati intern** · I benchmarked [video analytics](https://github.com/PRAVEENCHOURASIA01/dlstreamer_pipeline) on CPUs and GPUs in summer 2025.
+- **Team SRMAUV** · I led software development for our underwater robots. Our team placed fourth out of 13 and won the Special Award for Tenacity.
 
-## Start Here
+## Selected projects
 
-- 🧠 **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** - a tiny GPT from scratch in PyTorch, small enough to read in one sitting
-- 🔍 **[RAG Lens](https://github.com/PRAVEENCHOURASIA01/RAG-lens)** - glass-box RAG where every stage is inspectable and measured
-- 📚 **[Precedent](https://github.com/PRAVEENCHOURASIA01/precedent)** - incident memory for on-call engineers and AI agents
-- 🛠️ **[DevOps MCP](https://github.com/PRAVEENCHOURASIA01/Devops-MCP)** - local-first MCP server for one software project
-- 💼 **[Shortlist](https://shortlist-liart-three.vercel.app)** - formal, swipe-based hiring for freshers and recruiters; HR makes the first move
+| Project | What I built |
+| :--- | :--- |
+| **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** | A tiny GPT in PyTorch. You can read the [whole transformer](https://github.com/PRAVEENCHOURASIA01/microgpt/blob/main/src/microgpt/model.py) in one file, then train it on Shakespeare. |
+| **[RAG Lens](https://github.com/PRAVEENCHOURASIA01/RAG-lens)** | A local search lab. Switching from dense search to hybrid search with reranking raised [Hit@5](https://github.com/PRAVEENCHOURASIA01/RAG-lens/blob/main/docs/EVALUATION.md) from **55.8% to 78.8%** on my test set. |
+| **[Precedent](https://github.com/PRAVEENCHOURASIA01/precedent)** | Paste a stack trace to find similar incidents and the runbook passages that explain the fix. |
+| **[Spotter](https://github.com/PRAVEENCHOURASIA01/Spotter)** | A desktop app that sorts downloads, finds duplicates and handles PDFs locally. [Try it](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/apps/spotter/) |
+| **[DiskVerse](https://github.com/PRAVEENCHOURASIA01/DiskVerse)** | A 3D map of your disk. Folders orbit like planets, and the biggest ones show you where your space went. |
 
-## Current Projects
+<details>
+<summary><strong>More projects in AI, robotics and software</strong></summary>
 
-### AI Systems & Agents
+#### AI and developer tools
 
-- 📚 **[Precedent](https://github.com/PRAVEENCHOURASIA01/precedent)** - Paste a stack trace, find the past incidents that failed the same way, with citations (Python, Rust, MCP)
-- 🔍 **[RAG Lens](https://github.com/PRAVEENCHOURASIA01/RAG-lens)** - BM25, fusion, reranking and metrics written by hand; runs offline
-- 🛠️ **[DevOps MCP](https://github.com/PRAVEENCHOURASIA01/Devops-MCP)** - Policy-restricted access to files, Git, deps and pytest, plus a live JSON-RPC dashboard
-- 🪞 **[MIRROR](https://github.com/PRAVEENCHOURASIA01/MIRROR)** - Black-box API behaviour discovery engine (FastAPI, SQLite, React, three.js)
-- 🏨 **[hotel-runner](https://github.com/PRAVEENCHOURASIA01/hotel-runner)** - An agent that runs a pretend 20-room hotel for a day; local LLM via Ollama
-- 🎫 **[ticket-triage-api](https://github.com/PRAVEENCHOURASIA01/ticket-triage-api)** - Support tickets auto-classified by category, priority and sentiment (FastAPI, Postgres, Docker)
+- [DevOps MCP](https://github.com/PRAVEENCHOURASIA01/Devops-MCP) gives an assistant limited access to one project's files, Git history and tests.
+- [MIRROR](https://github.com/PRAVEENCHOURASIA01/MIRROR) explores how an API behaves by observing its responses.
+- [Hotel Runner](https://github.com/PRAVEENCHOURASIA01/hotel-runner) puts a local language model in charge of a simulated 20-room hotel.
+- [Mini GPT Customizer](https://mini-gpt-customizer-flame.vercel.app/) lets you train a small model on your own text.
+- [Ticket Triage](https://github.com/PRAVEENCHOURASIA01/ticket-triage-api) sorts support requests by category, priority and sentiment.
 
-### Models From Scratch
+#### Robotics
 
-- 🧠 **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** - Decoder-only transformer, hand-trained BPE, KV cache, and a lab that measures what it can't do
-- 🧪 **[mini-gpt-customizer](https://mini-gpt-customizer-flame.vercel.app)** - Swap the dataset, train, and get results and docs written for you
-- 🥦 **[FreshScan](https://github.com/PRAVEENCHOURASIA01/food-freshness-detector)** - YOLOv8 + MobileNetV2 food freshness detection from a webcam
+- [ROS 2 rover](https://github.com/PRAVEENCHOURASIA01/rover2_ws) connects a four-wheel rover to a Raspberry Pi, Nav2 and a ground station.
+- [Robot vision](https://github.com/PRAVEENCHOURASIA01/projectAIOT) uses an Intel RealSense camera and YOLOv8 to identify objects and measure depth.
+- [Navigation simulator](https://github.com/PRAVEENCHOURASIA01/my_bot_nav2_sim) combines ROS 2, Nav2 and YOLOv8 for autonomous navigation.
 
-### Full-Stack Products
+#### Apps
 
-- 💼 **[Shortlist](https://shortlist-liart-three.vercel.app)** - Blind profiles, strict filter matching; Next.js web + Expo app on Supabase
-- 🧭 **[OnboardHQ](https://onboardhq-blue.vercel.app)** - Open-source client onboarding hub for e-commerce SaaS teams
-- 🌌 **[DiskVerse](https://github.com/PRAVEENCHOURASIA01/DiskVerse)** - Cross-platform 3D disk analyzer (Rust, Tauri v2, React, Three.js)
-- 🎬 **[MovieBase](https://moviebasepedia.vercel.app/)** - Movie discovery with the TMDB API and offline IndexedDB
-- 🔥 **[SRM FaceRank](https://srm-facerank.vercel.app)** - Campus voting game with live ELO rankings (FastAPI, Next.js)
+- [Shortlist](https://shortlist-liart-three.vercel.app/) helps new graduates meet recruiters through anonymous profiles.
+- [Upfront](https://github.com/PRAVEENCHOURASIA01/all_in_one_project_manager) brings tasks, calendar events and notes together offline.
+- [OnboardHQ](https://github.com/PRAVEENCHOURASIA01/OnboardHQ) gives e-commerce teams and their clients a shared onboarding workspace.
+- [MovieBase](https://moviebasepedia.vercel.app/) keeps track of what you've watched and what to watch next.
+- [SRM FaceRank](https://srm-facerank.vercel.app/) is a campus voting game with live Elo rankings.
 
-### Robotics & Edge AI
+</details>
 
-- 🤖 **[rover2_ws](https://github.com/PRAVEENCHOURASIA01/rover2_ws)** - ROS 2 rover workspace
-- 🗺️ **[my_bot_nav2_sim](https://github.com/PRAVEENCHOURASIA01/my_bot_nav2_sim)** - Autonomous navigation simulator with ROS 2, Nav2 and YOLOv8
-- ⚡ **[dlstreamer_pipeline](https://github.com/PRAVEENCHOURASIA01/dlstreamer_pipeline)** - Intel DL Streamer pipeline benchmarked on CPU vs GPU
-- 📡 **[projectAIOT](https://github.com/PRAVEENCHOURASIA01/projectAIOT)** - My main AIoT project
+## Around GitHub
 
-## GitHub Activity
+[![Animated snake tracing my GitHub contributions](https://raw.githubusercontent.com/PRAVEENCHOURASIA01/PRAVEENCHOURASIA01/output/snake.svg)](https://github.com/PRAVEENCHOURASIA01?tab=repositories)
 
-![Snake eating my contribution graph](https://raw.githubusercontent.com/PRAVEENCHOURASIA01/PRAVEENCHOURASIA01/output/snake.svg)
-
-## What I'm Doing
-
-- **Building AI from the ground up** - training GPTs from scratch to understand every layer
-- **Shipping AI systems** - RAG, MCP servers and agents that run locally and show their work
-- **Building Shortlist** - a hiring app for freshers, web and phone
-- **Open to** - internships and collaborations in AI and software engineering
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/-Praveen_Chourasia-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-chourasia/)
-[![Portfolio](https://img.shields.io/badge/-praveen007.vercel.app-FF5722?style=flat-square&logo=vercel&logoColor=white)](https://praveen007.vercel.app/)
-[![X](https://img.shields.io/badge/-pcodes007-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/pcodes007)
-[![Email](https://img.shields.io/badge/-pcodes007@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pcodes007@gmail.com)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PRAVEENCHOURASIA01)
-
----
-
-### Experience & Recognition
-
-- **Intel Unnati Summer Intern** (May–Jul 2025) - benchmarked a DL Streamer pipeline on CPU vs GPU
-- **Software Lead, Team SRMAUV** - ROV team placed 4th of 13 and won the Special Award for Tenacity
-
-### Philosophy
-
-> Build it from scratch once, so you actually understand it. Then ship it.
+I'm open to **internships and collaborations** in AI and software engineering. [Email me](mailto:pcodes007@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/praveen-chourasia/).
