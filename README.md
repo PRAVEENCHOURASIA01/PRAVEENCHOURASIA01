@@ -1,10 +1,3 @@
-<a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-night.webp">
-    <img src="./assets/hero-day.webp" width="100%" alt="An anime scene of Praveen coding by a window in Chennai. He says: Hi, I'm Praveen. I got into AI through underwater robots. Now I train tiny language models from scratch.">
-  </picture>
-</a>
-
 # Hi, I'm Praveen 👋
 
 📍 **Chennai, India** | 🧠 **Trains tiny language models from scratch** | 🌊 **Came to AI through underwater robots**
@@ -84,11 +77,3 @@ Studying computer science (IoT) at **SRM Institute of Science and Technology**. 
 
 ---
 
-<details>
-<summary>Random Facts</summary>
-
-- Switch GitHub between light and dark mode. The scene at the top turns from day to night
-- In the night scene, the loss curve in the glasses really does go down
-- There's a shooting star up there too. Dark mode only
-
-</details>
