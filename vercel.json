@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "test -f assets/coast.svg && test ! -d app && test ! -d src/app && test ! -d pages && test ! -d src/pages && git diff --quiet HEAD^ HEAD -- . ':(exclude)README.md' ':(exclude)assets/coast.svg' ':(exclude)vercel.json'"
+}

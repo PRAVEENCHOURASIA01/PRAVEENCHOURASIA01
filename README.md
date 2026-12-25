@@ -1,10 +1,10 @@
 <a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/"><img src="./assets/coast.svg" width="100%" alt="Praveen Chourasia · AI engineering and robotics · Chennai, India"></a>
 
 <p align="center">
-  <a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/"><strong>Website</strong></a> &nbsp; · &nbsp;
-  <a href="https://praveen007.vercel.app/">Portfolio</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/praveen-chourasia/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://x.com/pcodes007">X</a> &nbsp; · &nbsp;
+  <a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/"><strong>Website</strong></a> ·
+  <a href="https://praveen007.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/praveen-chourasia/">LinkedIn</a> ·
+  <a href="https://x.com/pcodes007">X</a> ·
   <a href="mailto:pcodes007@gmail.com">Email</a>
 </p>
 
