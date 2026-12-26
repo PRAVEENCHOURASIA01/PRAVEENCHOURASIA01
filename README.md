@@ -1,8 +1,8 @@
 # Hi, I'm Praveen 👋
 
-📍 **Chennai, India** | 🧠 **Trains tiny language models from scratch** | 🌊 **Came to AI through underwater robots**
+📍 **Chennai, India** | 🌊 **Came to AI through underwater robots**
 
-Studying computer science (IoT) at **SRM Institute of Science and Technology**. Open to **internships and collaborations** in AI and software engineering.
+Studying computer science (IoT) at **SRM Institute of Science and Technology**. Open to **collaborations** in AI and software engineering.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
