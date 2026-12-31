@@ -5,18 +5,52 @@
 
 I came to AI through underwater robots. Now I build developer tools, desktop apps and small language models.
 
-[Website ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/) · [Watch demos ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/) · [LinkedIn ↗](https://www.linkedin.com/in/praveen-chourasia/) · [Email ↗](mailto:pcodes007@gmail.com)
+[Website ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/) · [Watch 9 demos ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/) · [LinkedIn ↗](https://www.linkedin.com/in/praveen-chourasia/) · [Email ↗](mailto:pcodes007@gmail.com)
 
-#### `01`　SELECTED WORK
+## Selected work
 
-| Project | What it does | Try it |
-| :--- | :--- | :--- |
-| **[Kavach](https://github.com/PRAVEENCHOURASIA01/kavach)** | Checks AI-written functions against rules you define. | [Explore ↗](https://praveenchourasia01.github.io/kavach/) |
-| **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** | Shows how a tiny GPT predicts the next token. | [Demo ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/microgpt/) |
-| **[Synapse](https://github.com/PRAVEENCHOURASIA01/synapse)** | Turns a request into a shell command you can review. | [Demo ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/synapse/) |
-| **[Spotter](https://github.com/PRAVEENCHOURASIA01/Spotter)** | Finds files, sorts downloads and handles PDFs offline. | [Download ↗](https://praveenchourasia01.github.io/Spotter/) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PRAVEENCHOURASIA01/kavach"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/kavach-dark.svg">
+<img width="400" src="./assets/kavach-light.svg" alt="Kavach">
+</picture></a>
+<br>Check AI-written functions against rules you define.<br>
+<a href="https://praveenchourasia01.github.io/kavach/">Explore ↗</a> · <a href="https://github.com/PRAVEENCHOURASIA01/kavach">Code ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/PRAVEENCHOURASIA01/microgpt"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/microgpt-dark.svg">
+<img width="400" src="./assets/microgpt-light.svg" alt="microgpt">
+</picture></a>
+<br>See how a small GPT predicts the next token.<br>
+<a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/microgpt/">Demo ↗</a> · <a href="https://github.com/PRAVEENCHOURASIA01/microgpt">Code ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PRAVEENCHOURASIA01/synapse"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/synapse-dark.svg">
+<img width="400" src="./assets/synapse-light.svg" alt="Synapse">
+</picture></a>
+<br>Review a suggested shell command before running it.<br>
+<a href="https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/synapse/">Demo ↗</a> · <a href="https://github.com/PRAVEENCHOURASIA01/synapse">Code ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/PRAVEENCHOURASIA01/Spotter"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/spotter-dark.svg">
+<img width="400" src="./assets/spotter-light.svg" alt="Spotter">
+</picture></a>
+<br>Find files, sort downloads and work with PDFs offline.<br>
+<a href="https://praveenchourasia01.github.io/Spotter/">Download ↗</a> · <a href="https://github.com/PRAVEENCHOURASIA01/Spotter">Code ↗</a>
+</td>
+</tr>
+</table>
 
-#### `02`　MORE PROJECTS
+<details>
+<summary><b>Browse 20 more projects</b></summary>
+
 
 **Apps**　 [NearTalk](https://github.com/PRAVEENCHOURASIA01/NearTalk) · [Upfront](https://github.com/PRAVEENCHOURASIA01/upfront) · [DiskVerse](https://github.com/PRAVEENCHOURASIA01/DiskVerse) · [Domino](https://github.com/PRAVEENCHOURASIA01/domino) · [FilmBinder](https://github.com/PRAVEENCHOURASIA01/filmbinder)
 
@@ -26,6 +60,6 @@ I came to AI through underwater robots. Now I build developer tools, desktop app
 
 **Labs**　 [Ask your data](https://github.com/PRAVEENCHOURASIA01/mini-gpt-customizer) · [Hotel Runner](https://github.com/PRAVEENCHOURASIA01/hotel-runner) · [DL Streamer](https://github.com/PRAVEENCHOURASIA01/dlstreamer_pipeline) · [Robot Vision](https://github.com/PRAVEENCHOURASIA01/projectAIOT) · [Rover2](https://github.com/PRAVEENCHOURASIA01/rover2_ws) · [Navigation](https://github.com/PRAVEENCHOURASIA01/my_bot_nav2_sim)
 
-#### `03`　TECHNOLOGIES
+</details>
 
 <img width="580" src="https://skillicons.dev/icons?i=python,pytorch,cpp,ros,opencv,go,rust,ts,react,nextjs,fastapi,postgres,docker,linux&perline=14" alt="Python, PyTorch, C++, ROS, OpenCV, Go, Rust, TypeScript, React, Next.js, FastAPI, PostgreSQL, Docker, Linux">
