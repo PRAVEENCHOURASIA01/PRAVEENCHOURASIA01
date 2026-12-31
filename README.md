@@ -5,7 +5,7 @@
 
 I came to AI through underwater robots. Now I build developer tools, desktop apps and small language models.
 
-[Website ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/) · [Watch 9 demos ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/) · [LinkedIn ↗](https://www.linkedin.com/in/praveen-chourasia/) · [Email ↗](mailto:pcodes007@gmail.com)
+[Website ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/) · [Watch demos ↗](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/) · [LinkedIn ↗](https://www.linkedin.com/in/praveen-chourasia/) · [Email ↗](mailto:pcodes007@gmail.com)
 
 #### `01`　SELECTED WORK
 
