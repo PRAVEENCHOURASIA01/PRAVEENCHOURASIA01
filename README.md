@@ -17,6 +17,8 @@ Studying computer science (IoT) at **SRM Institute of Science and Technology**. 
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
+[Explore my projects](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/) · [Watch the demos](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/)
+
 ## Start Here
 
 - 🧠 **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** - a tiny GPT in PyTorch, with the [whole model in one file](https://github.com/PRAVEENCHOURASIA01/microgpt/blob/main/src/microgpt/model.py)
@@ -29,13 +31,17 @@ Studying computer science (IoT) at **SRM Institute of Science and Technology**. 
 
 ### AI & Language Models
 
-- 🧠 **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** - Attention, KV cache and tokenizers, written by hand and small enough to read in one sitting
+- 🧠 **[microgpt](https://github.com/PRAVEENCHOURASIA01/microgpt)** - Attention, KV cache and tokenizers, written by hand and small enough to read in one sitting ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/microgpt/))
 - 🔎 **[RAG Lens](https://github.com/PRAVEENCHOURASIA01/RAG-lens)** - Inspect, swap and measure every stage of a RAG system, all on your own machine
-- 🎛️ **[Mini GPT Customizer](https://mini-gpt-customizer-flame.vercel.app/)** - Train a small model on your own text
-- 🏨 **[Hotel Runner](https://github.com/PRAVEENCHOURASIA01/hotel-runner)** - A 20-room pretend hotel, with a local language model on the front desk
+- 📄 **[Ask your data](https://github.com/PRAVEENCHOURASIA01/mini-gpt-customizer)** - [Ask a question](https://mini-gpt-customizer-flame.vercel.app/) about a document and see the exact line behind the answer ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/ask-your-data/))
+- 🏨 **[Hotel Runner](https://github.com/PRAVEENCHOURASIA01/hotel-runner)** - Replay a hotel shift and compare how two automated policies handle delays and room closures
 
 ### Agents & Developer Tools
 
+- 🛡️ **[Kavach](https://github.com/PRAVEENCHOURASIA01/kavach)** - Define the rules a function must follow, then check AI-written code against them. [Try it](https://praveenchourasia01.github.io/kavach/)
+- 💻 **[Synapse](https://github.com/PRAVEENCHOURASIA01/synapse)** - Describe a task in plain English and review the suggested command before it runs ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/synapse/))
+- 🦋 **[Mayfly](https://github.com/PRAVEENCHOURASIA01/mayfly)** - Start a temporary Linux desktop that discards session changes when you close it ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/mayfly/))
+- 👥 **[TwoUsers](https://github.com/PRAVEENCHOURASIA01/twousers)** - Check whether one test account can see another account’s private data in your app ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/twousers/))
 - 🚨 **[Precedent](https://github.com/PRAVEENCHOURASIA01/precedent)** - Paste a stack trace, get past incidents and cited runbooks. Speaks REST and MCP
 - 🧰 **[DevOps MCP](https://github.com/PRAVEENCHOURASIA01/Devops-MCP)** - Lets an AI assistant into one project's files, Git state and tests, and nothing else
 - 🪞 **[MIRROR](https://github.com/PRAVEENCHOURASIA01/MIRROR)** - Pokes an unknown API, works out its rules, then builds a replica
@@ -50,12 +56,15 @@ Studying computer science (IoT) at **SRM Institute of Science and Technology**. 
 
 ### Apps & Web
 
-- 🧹 **[Spotter](https://github.com/PRAVEENCHOURASIA01/Spotter)** - Free on Mac, Windows and Linux. Your PDFs never leave your computer
+- 📲 **[NearTalk](https://github.com/PRAVEENCHOURASIA01/NearTalk)** - Chat over Bluetooth when mobile data is unavailable ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/neartalk/))
+- 🔗 **[Domino](https://github.com/PRAVEENCHOURASIA01/domino)** - See which accounts you could lose access to if you lost your phone, SIM or email ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/domino/))
+- 🧾 **[InvoiceMatch](https://github.com/PRAVEENCHOURASIA01/invoicematch)** - Check supplier invoices against orders, deliveries and tax records before payment
+- 🧹 **[Spotter](https://github.com/PRAVEENCHOURASIA01/Spotter)** - Free on Mac, Windows and Linux. Your PDFs never leave your computer ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/spotter/))
 - 🪐 **[DiskVerse](https://github.com/PRAVEENCHOURASIA01/DiskVerse)** - Folders are planets, big files are asteroids, and `node_modules` can finally go
-- ✅ **[Upfront](https://github.com/PRAVEENCHOURASIA01/all_in_one_project_manager)** - Type "Submit report Friday 5pm" and it does the rest, offline
+- ✅ **[Upfront](https://github.com/PRAVEENCHOURASIA01/upfront)** - Type "Submit report Friday 5pm" and it schedules a task offline ([demo](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/videos/upfront/))
 - 🤝 **[OnboardHQ](https://github.com/PRAVEENCHOURASIA01/OnboardHQ)** - One onboarding workspace for e-commerce teams and their clients ([live demo](https://onboardhq-blue.vercel.app))
 - 🕶️ **[Shortlist](https://shortlist-liart-three.vercel.app/)** - New graduates meet recruiters through anonymous profiles
-- 🎬 **[MovieBase](https://moviebasepedia.vercel.app/)** - What you've watched, and what to watch next
+- 🎬 **[FilmBinder](https://github.com/PRAVEENCHOURASIA01/filmbinder)** - Keep a private film and TV library in your browser and share selected reviews. [Open FilmBinder](https://filmbinder.vercel.app/)
 - 🏆 **[SRM FaceRank](https://srm-facerank.vercel.app/)** - A campus voting game with live Elo rankings
 
 ## GitHub Activity
@@ -70,7 +79,7 @@ Studying computer science (IoT) at **SRM Institute of Science and Technology**. 
 ## Connect
 
 [![Website](https://img.shields.io/badge/-Website-E85C34?style=flat-square&logo=githubpages&logoColor=white)](https://praveenchourasia01.github.io/PRAVEENCHOURASIA01/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://praveen007.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://praveen-gpu.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-chourasia/)
 [![pcodes007](https://img.shields.io/badge/-pcodes007-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/pcodes007)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pcodes007@gmail.com)
